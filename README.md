@@ -1,5 +1,8 @@
 # Arduino birthday 
 
+## Project Demo
+Link: https://youtube.com/shorts/XlbgmTgrRS8
+
 ## Project Overview
 The Arduino flashes three LEDs, each with its own 220 Ω resistor, in a random pattern.
 A buzzer plays the birthday song.
